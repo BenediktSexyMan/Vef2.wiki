@@ -3,6 +3,6 @@ Ubuntu Server er server útgáfa af open source stýrikerfinu Ubuntu sem er ákv
 # 2
 Apache og NginX (Engine X) eru http server-ar sem að gefa stýrikerfum aðgang að hyper text transfer protocal (http). Apache serverinn var stofnaður árið 1995 og varð hann 20 ára árið 2015, þess vegar er appeche server-in þekktari, með stærra samfélag og stundum meira stable heldur en NginX. NginX hinsvegar nýrri (2004) og hraðvirkari. Samkvæmt könnun sem var gerð Þá um lok 2017 voru 30% af top vinsælustu vefsíðunum að keyra NginX.
 # 3
-+# Application Server
++ # Application Server
 &nbsp; Application server er module eða server sem að gefur ákveðnum applications aðgang að http server-um og service-um eins og Apache eða NginX til dæmis.
--## CGI
+- ## CGI
