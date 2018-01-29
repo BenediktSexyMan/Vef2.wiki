@@ -5,5 +5,4 @@ Apache og NginX (Engine X) eru http server-ar sem að gefa stýrikerfum aðgang 
 # 3
 # Application Server
 - Application server er module eða server sem að gefur ákveðnum applications aðgang að http server-um og service-um eins og Apache eða NginX til dæmis.
-- ## CGI-break  
-CGI eða Common Gateway Interface er specification sem að býður upp á protocol fyrir server-inn að keyra forrit sem að býr til vefsíður dynamically.
+- ## CGI-break  CGI eða Common Gateway Interface er specification sem að býður upp á protocol fyrir server-inn að keyra forrit sem að býr til vefsíður dynamically.
